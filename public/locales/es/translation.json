@@ -116,7 +116,7 @@
     "portfolio": {
       "eyebrow": "Trabajos seleccionados",
       "title": "Proyectos que he construido y opero",
-      "subtitle": "Infraestructura cloud, sitios para clientes y plataformas web — desde mis clientes de consultoría hasta los sitios que he construido en Czech Group.",
+      "subtitle": "Infraestructura cloud, sitios para clientes y e-shops — desde mis clientes de consultoría IT y más de 55 sitios en Czech Group hasta proyectos freelance.",
       "featured": "Destacado",
       "visit": "Visitar sitio",
       "filter_all": "Todos",
@@ -126,8 +126,10 @@
         "ecommerce": "E-commerce",
         "services": "Servicios",
         "corporate": "Corporativo",
-        "education": "Educación",
-        "travel": "Turismo"
+        "internal": "Interno",
+        "travel": "Turismo",
+        "health": "Salud",
+        "music": "Música"
       },
       "projects": {
         "bikespezl": {
@@ -149,51 +151,31 @@
             "cost": "Las instancias se apagan automáticamente cuando no se usan para mantener los costos bajos"
           }
         },
-        "prohopo": {
-          "description": "Plataforma inmobiliaria construida desde cero con un administrador dinámico tipo CMS, donde contenido, propiedades e imágenes se actualizan en tiempo real."
-        },
-        "adam_ruzicka": {
-          "description": "Sitio inmobiliario a medida, con diseño propio y lógica personalizada que adapta el contenido según la interacción del usuario."
-        },
         "cayman": {
           "description": "Sitio web, marketing digital y campañas pagadas en redes para un tour operator de day trips en Praga, más una propuesta de rediseño integrada con las reservas de FareHarbor."
-        },
-        "fencee": {
-          "description": "Mejoras full stack en la tienda online y las herramientas de back-office de esta marca checa de cercas."
-        },
-        "dogtrace": {
-          "description": "Funcionalidades de punta a punta para el sitio de un producto de rastreo GPS para perros, con páginas comerciales y técnicas."
-        },
-        "sysel_polak": {
-          "description": "Construido desde cero con una implementación UX/UI fiel al diseño para este estudio jurídico checo."
-        },
-        "doucebnice": {
-          "description": "Plataforma completa desde cero: UI, comportamiento responsive y flujo de datos implementados 1:1 con los mockups."
-        },
-        "autojeraby": {
-          "description": "Sitio completo para una empresa de arriendo de grúas, con implementación de front-end y back-end."
-        },
-        "starlux": {
-          "description": "Desarrollo de punta a punta para una marca de iluminación, con front y back end alineados a su sistema de diseño."
-        },
-        "chytre_strechy": {
-          "description": "Creado desde cero para una empresa de techumbres, con UX/UI fiel al diseño y un back end editable."
-        },
-        "veterinar": {
-          "description": "Rehice la lógica de agendamiento de una red de clínicas veterinarias con varias sedes, incluido el manejo de fechas."
         },
         "grimefighters": {
           "description": "Sitio completo para una empresa canadiense de servicios de limpieza, con un front end limpio y lógica mantenible."
         },
-        "pronachem": {
-          "description": "Rediseño de la página de inicio con banners, CTAs y mejor comportamiento responsive para móviles."
+        "michela_balmas": {
+          "description": "Sitio web para una psicóloga italiana: páginas editables por secciones, formulario de contacto y panel de administración, con front end en React + TypeScript, API en Node/Express y Firebase."
         },
-        "ekoplant": {
-          "description": "Página de inicio modernizada con contenido editable y mejor comportamiento responsive."
-        },
-        "myjoys": {
-          "description": "Renovación de la página de inicio de una marca alemana de productos de baño, con banners editables y mejoras de UI."
+        "music": {
+          "description": "Mi landing de músico, la que comparto desde Instagram: últimas publicaciones del feed de Instagram, canciones originales y un formulario de booking que envía las solicitudes por email con una función de Vercel."
         }
+      },
+      "screenshot_alt": "Captura de {{title}}",
+      "consulting": {
+        "title": "Consultoría IT",
+        "subtitle": "Infraestructura y trabajo digital para mis propios clientes de consultoría."
+      },
+      "czechgroup": {
+        "title": "Czech Group",
+        "more": "+ más proyectos con Czech Group"
+      },
+      "freelance": {
+        "title": "Freelance",
+        "subtitle": "Proyectos independientes para clientes particulares — y mi propia página de músico."
       }
     },
     "company": {

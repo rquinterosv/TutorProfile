@@ -116,7 +116,7 @@
     "portfolio": {
       "eyebrow": "Selected Work",
       "title": "Projects I've built and run",
-      "subtitle": "Cloud infrastructure, client websites and web platforms — from my consulting clients to the sites I've built at Czech Group.",
+      "subtitle": "Cloud infrastructure, client websites and e-shops — from my IT consulting clients and 55+ sites at Czech Group to freelance work.",
       "featured": "Featured",
       "visit": "Visit site",
       "filter_all": "All",
@@ -126,8 +126,10 @@
         "ecommerce": "E-commerce",
         "services": "Services",
         "corporate": "Corporate",
-        "education": "Education",
-        "travel": "Travel"
+        "internal": "Internal",
+        "travel": "Travel",
+        "health": "Health",
+        "music": "Music"
       },
       "projects": {
         "bikespezl": {
@@ -149,51 +151,31 @@
             "cost": "Instances shut down automatically when idle to keep costs low"
           }
         },
-        "prohopo": {
-          "description": "Real-estate platform built from the ground up with a fully dynamic CMS-style admin where content, listings and imagery can be updated in real time."
-        },
-        "adam_ruzicka": {
-          "description": "Bespoke real-estate website with custom design and tailored logic that adapts content based on user interaction."
-        },
         "cayman": {
           "description": "Website, digital marketing and paid social campaigns for a Prague day-trip tour operator, plus a redesign proposal integrated with FareHarbor bookings."
-        },
-        "fencee": {
-          "description": "Full stack improvements to the storefront and back-office tooling for this Czech fencing brand."
-        },
-        "dogtrace": {
-          "description": "End-to-end features for a GPS dog-tracking product site with marketing and technical pages."
-        },
-        "sysel_polak": {
-          "description": "Built from scratch with a pixel-perfect UX/UI implementation for this Czech legal-services firm."
-        },
-        "doucebnice": {
-          "description": "Complete platform from zero — UI, responsive behavior and data flow implemented 1:1 with the mockups."
-        },
-        "autojeraby": {
-          "description": "Full site for a crane-rental company with complete front-end and back-end implementation."
-        },
-        "starlux": {
-          "description": "End-to-end build for a lighting brand with complete front and back end matching its design system."
-        },
-        "chytre_strechy": {
-          "description": "Created from scratch for a roofing company with a faithful UX/UI and an editable back end."
-        },
-        "veterinar": {
-          "description": "Rebuilt the scheduling logic for a multi-location vet clinic network, including date handling."
         },
         "grimefighters": {
           "description": "Full site for a Canadian cleaning-services company with a clean front end and maintainable logic."
         },
-        "pronachem": {
-          "description": "Rebuilt homepage with banners, CTAs and improved responsive behavior for the mobile flow."
+        "michela_balmas": {
+          "description": "Website for an Italian psychologist: pages editable section by section, contact form and an admin panel, on a React + TypeScript front end with a Node/Express API and Firebase."
         },
-        "ekoplant": {
-          "description": "Modernized homepage with an editable content surface and improved responsive behavior."
-        },
-        "myjoys": {
-          "description": "Refreshed homepage for a German bathroom-goods brand with editable banners and UI updates."
+        "music": {
+          "description": "My musician landing page, shared from Instagram: latest posts pulled from the Instagram feed, original songs and a booking form that emails requests through a Vercel function."
         }
+      },
+      "screenshot_alt": "Screenshot of {{title}}",
+      "consulting": {
+        "title": "IT consulting",
+        "subtitle": "Infrastructure and digital work for my own consulting clients."
+      },
+      "czechgroup": {
+        "title": "Czech Group",
+        "more": "+ more projects with Czech Group"
+      },
+      "freelance": {
+        "title": "Freelance",
+        "subtitle": "Independent builds for individual clients — and my own music page."
       }
     },
     "company": {
