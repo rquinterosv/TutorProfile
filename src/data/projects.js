@@ -11,17 +11,13 @@ export const featuredProject = {
   stack: ['AWS', 'EC2', 'Rhino.Compute', 'Grasshopper'],
 };
 
-export const consultingProjects = [
-  { id: 'cayman', title: 'Cayman Travel', link: 'https://caymantravel.eu/', domain: 'caymantravel.eu', category: 'travel', stack: ['WordPress', 'FareHarbor'] },
-];
-
 // `internal: true` links inside this site (react-router) instead of opening a new tab.
 export const freelanceProjects = [
+  { id: 'cayman', title: 'Cayman Travel', link: 'https://caymantravel.eu/', category: 'travel', stack: ['WordPress', 'FareHarbor'] },
   {
     id: 'michela_balmas',
     title: 'Michela Balmas',
     link: 'https://michelabalmas.vercel.app/',
-    domain: 'michelabalmas.vercel.app',
     category: 'health',
     stack: ['React + TypeScript', 'Node/Express', 'Firebase', 'Vercel'],
   },
@@ -33,5 +29,6 @@ export const freelanceProjects = [
     category: 'music',
     stack: ['React', 'Instagram feed', 'Resend', 'Vercel Functions'],
   },
-  { id: 'grimefighters', title: 'Grime Fighters', link: 'https://grimefighters.ca/', domain: 'grimefighters.ca', category: 'services', stack: ['HTML/CSS', 'JavaScript'] },
+  { id: 'grimefighters', title: 'Grime Fighters', link: 'https://grimefighters.ca/', category: 'services', stack: ['HTML/CSS', 'JavaScript'] },
+  { id: 'desafio', title: 'Desafío Latam', link: 'https://desafiolatam.com/', category: 'education', stack: ['JavaScript', 'React', 'Node.js', 'Ruby on Rails'] },
 ];

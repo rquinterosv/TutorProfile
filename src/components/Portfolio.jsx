@@ -2,11 +2,11 @@ import { useState, useEffect, useRef, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SectionHeader from './SectionHeader';
-import { featuredProject, consultingProjects, freelanceProjects } from '../data/projects';
+import { featuredProject, freelanceProjects } from '../data/projects';
 import czechGroup from '../data/czechgroup-projects.json';
 
 // Screenshots are optional: drop {id}-desktop.webp / {id}-mobile.webp into
-// src/assets/img/projects and they show up; until then a placeholder renders.
+// src/assets/img/projects and they show up; without a desktop shot the card has no image.
 const screenshots = import.meta.glob('../assets/img/projects/*.webp', { eager: true, import: 'default' });
 const screenshot = (id, variant) => screenshots[`../assets/img/projects/${id}-${variant}.webp`] || null;
 
@@ -167,9 +167,9 @@ const FeaturedProject = () => {
   );
 };
 
-// ---------- Card for consulting / freelance projects (text via i18n) ----------
+// ---------- Card for freelance projects (text via i18n, no images) ----------
 
-const ProjectCard = ({ id, title, link, internal, stack, category, domain }) => {
+const ProjectCard = ({ id, title, link, internal, stack, category }) => {
   const { t } = useTranslation();
   return (
     <CardShell
@@ -178,12 +178,9 @@ const ProjectCard = ({ id, title, link, internal, stack, category, domain }) => 
       className="group flex flex-col h-full p-5 rounded-xl bg-white shadow-md hover:shadow-xl ring-1 ring-neutral-100 hover:ring-primary-200 transition-all duration-300 hover:-translate-y-1 text-left"
     >
       <div className="flex items-start justify-between gap-3 mb-3">
-        <div className="flex items-center gap-3 min-w-0">
-          <Favicon domain={domain} title={title} size={28} />
-          <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-primary-50 text-primary-600 ring-1 ring-primary-100">
-            {t(`home.portfolio.categories.${category}`)}
-          </span>
-        </div>
+        <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-primary-50 text-primary-600 ring-1 ring-primary-100">
+          {t(`home.portfolio.categories.${category}`)}
+        </span>
         <ExternalArrow className="text-neutral-400 shrink-0 transition-all duration-300 group-hover:text-primary-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
       </div>
       <h4 className="text-base font-bold text-neutral-800 mb-2 group-hover:text-primary-600 transition-colors">{title}</h4>
@@ -220,20 +217,14 @@ const CzechGroupStats = () => {
 
 // ---------- Czech Group: featured cards with screenshots ----------
 
-const Screenshot = ({ id, title, domain }) => {
+const Screenshot = ({ id, title }) => {
   const { t } = useTranslation();
   const desktop = screenshot(id, 'desktop');
   const mobile = screenshot(id, 'mobile');
+  if (!desktop) return null;
   return (
-    <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-neutral-100 to-primary-50">
-      {desktop ? (
-        <img src={desktop} alt={t('home.portfolio.screenshot_alt', { title })} loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
-      ) : (
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
-          <Favicon domain={domain} title={title} size={48} />
-          <span className="text-sm font-medium text-neutral-400">{domain}</span>
-        </div>
-      )}
+    <div className="relative aspect-[16/10] overflow-hidden bg-neutral-100">
+      <img src={desktop} alt={t('home.portfolio.screenshot_alt', { title })} loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
       {mobile && (
         <img
           src={mobile}
@@ -252,7 +243,7 @@ const CzechGroupFeaturedCard = ({ project }) => {
   const domain = domainOf(project.url);
   return (
     <article className="group flex flex-col h-full rounded-2xl overflow-hidden bg-white shadow-lg hover:shadow-2xl ring-1 ring-neutral-100 hover:ring-primary-200 transition-all duration-500 text-left">
-      <Screenshot id={project.id} title={project.title} domain={domain} />
+      <Screenshot id={project.id} title={project.title} />
       <div className="flex flex-col flex-grow p-6">
         <div className="flex flex-wrap items-center gap-2 mb-3">
           <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-primary-50 text-primary-600 ring-1 ring-primary-100">
@@ -439,12 +430,12 @@ const Portfolio = () => {
           className="mb-14"
         />
 
-        {/* IT consulting */}
+        {/* Freelance (includes IT consulting clients) */}
         <div className="mb-20">
-          <BlockHeading title={t('home.portfolio.consulting.title')} subtitle={t('home.portfolio.consulting.subtitle')} />
+          <BlockHeading title={t('home.portfolio.freelance.title')} subtitle={t('home.portfolio.freelance.subtitle')} />
           <FeaturedProject />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {consultingProjects.map((p) => (
+            {freelanceProjects.map((p) => (
               <ProjectCard key={p.id} {...p} />
             ))}
           </div>
@@ -461,16 +452,6 @@ const Portfolio = () => {
           </div>
           <CzechGroupGrid />
           <CzechGroupCompact />
-        </div>
-
-        {/* Freelance */}
-        <div>
-          <BlockHeading title={t('home.portfolio.freelance.title')} subtitle={t('home.portfolio.freelance.subtitle')} />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {freelanceProjects.map((p) => (
-              <ProjectCard key={p.id} {...p} />
-            ))}
-          </div>
         </div>
       </div>
     </section>

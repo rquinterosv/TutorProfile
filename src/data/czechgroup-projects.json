@@ -17,7 +17,7 @@
       "title": "Fencee",
       "url": "https://www.fencee.cz",
       "category": "E-commerce",
-      "role": { "en": "Main front-end developer, 2024–present", "es": "Desarrollador front-end principal, 2024–presente" },
+      "role": { "en": "Main front-end developer", "es": "Desarrollador front-end principal" },
       "stack": ["PHP/Nette", "Vue 3 + TypeScript", "LESS/SCSS", "MySQL"],
       "summary": {
         "en": "Electric-fencing e-shop selling in Czechia, Poland, Croatia and Slovenia. I built the product review section and a responsive typeahead search, adapted checkout to each country (local carriers, payment methods like CorvusPay, marketplace badges for Allegro and Ceneo), added a legal-warranty modal in the cart and per-language images in the admin.",
@@ -30,7 +30,7 @@
       "title": "Dogtrace",
       "url": "https://www.dogtrace.com",
       "category": "E-commerce",
-      "role": { "en": "Front-end developer, 2025–present", "es": "Desarrollador front-end, 2025–presente" },
+      "role": { "en": "Front-end developer", "es": "Desarrollador front-end" },
       "stack": ["PHP/Nette", "Vue 3 + TypeScript", "LESS", "MySQL"],
       "summary": {
         "en": "International store for GPS dog collars and training devices. I reworked the mobile product page, search and breadcrumbs, led an accessibility pass (minimum font sizes, contrast), integrated Ceneo reviews and rolled out the Polish version and new carriers for Croatia and Slovenia.",
@@ -43,7 +43,7 @@
       "title": "Briol",
       "url": "https://www.briol.cz",
       "category": "E-commerce",
-      "role": { "en": "Full stack developer, 2025–present", "es": "Desarrollador full stack, 2025–presente" },
+      "role": { "en": "Full stack developer", "es": "Desarrollador full stack" },
       "stack": ["PHP/Nette", "Vue 2", "SCSS", "MySQL migrations"],
       "summary": {
         "en": "B2C and B2B e-shop. I delivered complete features end to end: a product review system (data model, SQL migrations, admin and slider), a new sticky header with animated search and a contact box that adapts to business hours, B2B registration, an inquiry modal and WCAG AA color updates.",
@@ -56,7 +56,7 @@
       "title": "Sysel-Polák",
       "url": "https://www.sysel-polak.cz",
       "category": "Corporate",
-      "role": { "en": "Built from scratch, 2025", "es": "Construido desde cero, 2025" },
+      "role": { "en": "Built from scratch", "es": "Construido desde cero" },
       "stack": ["PHP/Nette", "Vue 2", "SCSS", "Swiper"],
       "summary": {
         "en": "Corporate site with an industrial product catalog, built almost entirely by me in about six weeks: homepage, product categories and lines, floor plans, software and application areas, product modals and full mobile version.",

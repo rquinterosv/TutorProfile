@@ -116,7 +116,7 @@
     "portfolio": {
       "eyebrow": "Selected Work",
       "title": "Projects I've built and run",
-      "subtitle": "Cloud infrastructure, client websites and e-shops — from my IT consulting clients and 55+ sites at Czech Group to freelance work.",
+      "subtitle": "Cloud infrastructure, client websites and e-shops — from my freelance and IT consulting clients to 55+ sites at Czech Group.",
       "featured": "Featured",
       "visit": "Visit site",
       "filter_all": "All",
@@ -129,7 +129,8 @@
         "internal": "Internal",
         "travel": "Travel",
         "health": "Health",
-        "music": "Music"
+        "music": "Music",
+        "education": "Education"
       },
       "projects": {
         "bikespezl": {
@@ -162,20 +163,19 @@
         },
         "music": {
           "description": "My musician landing page, shared from Instagram: latest posts pulled from the Instagram feed, original songs and a booking form that emails requests through a Vercel function."
+        },
+        "desafio": {
+          "description": "Full stack tutor at a Latin American coding bootcamp: taught JavaScript, React, Node.js and Ruby on Rails and reviewed students’ capstone projects. Earlier, product manager for new programs."
         }
       },
       "screenshot_alt": "Screenshot of {{title}}",
-      "consulting": {
-        "title": "IT consulting",
-        "subtitle": "Infrastructure and digital work for my own consulting clients."
-      },
       "czechgroup": {
         "title": "Czech Group",
         "more": "+ more projects with Czech Group"
       },
       "freelance": {
         "title": "Freelance",
-        "subtitle": "Independent builds for individual clients — and my own music page."
+        "subtitle": "IT consulting and independent builds for my own clients — plus my music page."
       }
     },
     "company": {

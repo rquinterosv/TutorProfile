@@ -116,7 +116,7 @@
     "portfolio": {
       "eyebrow": "Trabajos seleccionados",
       "title": "Proyectos que he construido y opero",
-      "subtitle": "Infraestructura cloud, sitios para clientes y e-shops — desde mis clientes de consultoría IT y más de 55 sitios en Czech Group hasta proyectos freelance.",
+      "subtitle": "Infraestructura cloud, sitios para clientes y e-shops — desde mis clientes freelance y de consultoría IT hasta más de 55 sitios en Czech Group.",
       "featured": "Destacado",
       "visit": "Visitar sitio",
       "filter_all": "Todos",
@@ -129,7 +129,8 @@
         "internal": "Interno",
         "travel": "Turismo",
         "health": "Salud",
-        "music": "Música"
+        "music": "Música",
+        "education": "Educación"
       },
       "projects": {
         "bikespezl": {
@@ -162,20 +163,19 @@
         },
         "music": {
           "description": "Mi landing de músico, la que comparto desde Instagram: últimas publicaciones del feed de Instagram, canciones originales y un formulario de booking que envía las solicitudes por email con una función de Vercel."
+        },
+        "desafio": {
+          "description": "Tutor full stack en un bootcamp de programación latinoamericano: enseñé JavaScript, React, Node.js y Ruby on Rails y revisé los proyectos finales de los estudiantes. Antes, product manager de nuevos programas."
         }
       },
       "screenshot_alt": "Captura de {{title}}",
-      "consulting": {
-        "title": "Consultoría IT",
-        "subtitle": "Infraestructura y trabajo digital para mis propios clientes de consultoría."
-      },
       "czechgroup": {
         "title": "Czech Group",
         "more": "+ más proyectos con Czech Group"
       },
       "freelance": {
         "title": "Freelance",
-        "subtitle": "Proyectos independientes para clientes particulares — y mi propia página de músico."
+        "subtitle": "Consultoría IT y proyectos independientes para mis propios clientes — y mi página de músico."
       }
     },
     "company": {
