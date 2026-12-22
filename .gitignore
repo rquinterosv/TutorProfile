@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Original photo sources (optimized copies live in public/images)
+fotos-nuevas

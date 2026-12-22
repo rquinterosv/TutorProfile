@@ -421,8 +421,25 @@
         "Solo · Dúo · Banda",
         "Sets de ~50 min"
       ],
-      "photo_alt": "Rafael Quinteros tocando en vivo",
+      "photo_alt": "Rafael Quinteros sonriendo, sentado en el suelo junto a su guitarra acústica negra frente a una pared de madera",
       "photo_placeholder": "Foto en vivo próximamente"
+    },
+    "gallery": {
+      "label": "Galería de fotos",
+      "prev": "Fotos anteriores",
+      "next": "Más fotos",
+      "alts": {
+        "estudio-02": "Rafael Quinteros sentado con las piernas cruzadas junto a su guitarra acústica negra con stickers, frente a una pared de madera azulada",
+        "estudio-03": "Rafael Quinteros sonriendo, sentado frente a un micrófono de estudio con su guitarra apoyada en la pared",
+        "estudio-04": "Rafael Quinteros cantando con los ojos cerrados mientras toca la guitarra frente al micrófono, en blanco y negro",
+        "estudio-05": "Rafael Quinteros tocando la guitarra acústica sentado en el suelo, mirando hacia el mástil",
+        "estudio-06": "Rafael Quinteros concentrado, tocando la guitarra acústica con la mirada hacia abajo, en blanco y negro",
+        "estudio-07": "Rafael Quinteros tocando la guitarra en el estudio, fotografiado entre los soportes de micrófono",
+        "estudio-08": "Primer plano de Rafael Quinteros tocando la guitarra acústica con mirada seria",
+        "estudio-09": "Rafael Quinteros riendo mientras toca la guitarra acústica, en blanco y negro",
+        "estudio-10": "Rafael Quinteros sentado en el suelo del estudio con su guitarra acústica negra al lado",
+        "en-vivo-01": "Rafael Quinteros abrazando su guitarra con audífonos puestos, sentado en el suelo junto a un atril, en blanco y negro"
+      }
     },
     "videos": {
       "eyebrow": "Mira",

@@ -4,7 +4,8 @@ import InstagramVideos from '../components/music/InstagramVideos';
 import BookingForm from '../components/music/BookingForm';
 import MusicFooter from '../components/music/MusicFooter';
 import ScrollLink from '../components/music/ScrollLink';
-import { heroPhoto, musicProjects, originalSongs, instagramUrl } from '../data/musicVideos';
+import PhotoGallery from '../components/music/PhotoGallery';
+import { heroPhoto, photoSrc, musicProjects, originalSongs, instagramUrl } from '../data/musicVideos';
 import { INSTAGRAM_ICON } from '../data/social';
 
 const LINEUPS = ['solo', 'duo', 'band'];
@@ -84,7 +85,17 @@ const Hero = () => {
           <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-ember-500/30 to-transparent blur-2xl" />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] ring-1 ring-cream/15 shadow-2xl shadow-black/50">
             {heroPhoto ? (
-              <img src={heroPhoto} alt={t('music.hero.photo_alt')} className="h-full w-full object-cover" />
+              <picture className="block h-full w-full">
+                <source srcSet={photoSrc(heroPhoto.name, 'webp')} type="image/webp" />
+                <img
+                  src={photoSrc(heroPhoto.name, 'jpg')}
+                  alt={t('music.hero.photo_alt')}
+                  width={heroPhoto.width}
+                  height={heroPhoto.height}
+                  className="h-full w-full object-cover"
+                  style={{ objectPosition: heroPhoto.position }}
+                />
+              </picture>
             ) : (
               // Placeholder until a live photo is added in src/data/musicVideos.js
               <div className="h-full w-full flex flex-col items-center justify-center gap-4 bg-[radial-gradient(ellipse_at_top,_#57412f_0%,_#1a130f_55%,_#110c09_100%)]">
@@ -269,6 +280,7 @@ const Music = () => {
       </Helmet>
 
       <Hero />
+      <PhotoGallery />
 
       <Section id="videos" className="scroll-mt-16 md:scroll-mt-20">
         <Heading eyebrow={t('music.videos.eyebrow')} title={t('music.videos.title')} text={t('music.videos.text')} />

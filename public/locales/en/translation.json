@@ -421,8 +421,25 @@
         "Solo · Duo · Band",
         "Sets of ~50 min"
       ],
-      "photo_alt": "Rafael Quinteros playing live",
+      "photo_alt": "Rafael Quinteros smiling, sitting on the floor next to his black acoustic guitar in front of a wooden wall",
       "photo_placeholder": "Live photo coming soon"
+    },
+    "gallery": {
+      "label": "Photo gallery",
+      "prev": "Previous photos",
+      "next": "More photos",
+      "alts": {
+        "estudio-02": "Rafael Quinteros sitting cross-legged beside his black acoustic guitar covered in stickers, in front of a blue-washed wooden wall",
+        "estudio-03": "Rafael Quinteros smiling, sitting in front of a studio microphone with his guitar leaning on the wall",
+        "estudio-04": "Rafael Quinteros singing with eyes closed while playing guitar at the microphone, in black and white",
+        "estudio-05": "Rafael Quinteros playing acoustic guitar sitting on the floor, looking toward the neck",
+        "estudio-06": "Rafael Quinteros focused, playing acoustic guitar and looking down, in black and white",
+        "estudio-07": "Rafael Quinteros playing guitar in the studio, photographed between microphone stands",
+        "estudio-08": "Close-up of Rafael Quinteros playing acoustic guitar with a serious look",
+        "estudio-09": "Rafael Quinteros laughing while playing acoustic guitar, in black and white",
+        "estudio-10": "Rafael Quinteros sitting on the studio floor with his black acoustic guitar beside him",
+        "en-vivo-01": "Rafael Quinteros hugging his guitar with headphones on, sitting on the floor next to a music stand, in black and white"
+      }
     },
     "videos": {
       "eyebrow": "Watch",

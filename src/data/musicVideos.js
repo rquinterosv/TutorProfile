@@ -14,11 +14,30 @@ export const BEHOLD_FEED_ID = 'VNRkLFnrNHGUqfLFwiOe';
 // How many of the latest posts to show.
 export const INSTAGRAM_POST_COUNT = 3;
 
-// Hero photo (4:5). Taken from the Instagram post https://www.instagram.com/p/Dfxe52glBMJ/
-// and stored locally so the hero never depends on the feed being up.
+// Photos live in public/images/music/ as <name>.webp plus a <name>.jpg fallback
+// (max 1800px wide). Alt texts are translated in music.gallery.alts.<name>.
+const PHOTO_DIR = '/images/music';
+export const photoSrc = (name, ext) => `${PHOTO_DIR}/${name}.${ext}`;
+
+// Hero photo, shown cropped to 4:5. `position` keeps Rafael and the guitar in frame.
 // Set to null to show the styled placeholder instead.
-import livePhoto from '../assets/img/music/live.jpg';
-export const heroPhoto = livePhoto;
+export const heroPhoto = { name: 'estudio-01', width: 1800, height: 1200, position: '65% 50%' };
+
+// Scrollable gallery under the hero. width/height are the real file sizes
+// (they reserve space before each lazy image loads).
+export const galleryPhotos = [
+  { name: 'estudio-02', width: 1800, height: 2700 },
+  { name: 'estudio-03', width: 1800, height: 1200 },
+  { name: 'estudio-04', width: 1800, height: 1200 },
+  { name: 'estudio-05', width: 1800, height: 2700 },
+  { name: 'estudio-06', width: 1800, height: 1200 },
+  { name: 'estudio-07', width: 1800, height: 1200 },
+  { name: 'estudio-08', width: 1800, height: 1200 },
+  { name: 'estudio-09', width: 1800, height: 1200 },
+  { name: 'estudio-10', width: 1800, height: 2700 },
+  // Previous hero, from the Instagram post https://www.instagram.com/p/Dfxe52glBMJ/
+  { name: 'en-vivo-01', width: 1026, height: 1280 },
+];
 
 // Music projects (handles are proper nouns; descriptions are in music.projects.<id>).
 export const musicProjects = [
